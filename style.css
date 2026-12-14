@@ -282,7 +282,7 @@ body {
     box-shadow: 0 10px 24px rgba(0, 0, 0, 0.1);
 }
 
-/* الأيقونة وجنبها العنوان، وتحتهم الخط */
+
 .card-head {
     display: flex;
     align-items: center;
