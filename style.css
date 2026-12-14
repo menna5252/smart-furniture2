@@ -1158,3 +1158,9 @@ body {
     .product-img { width: 100%; }
     .product-card .product-img img { height: 180px; }
 }
+
+@media (max-width: 991px) {
+    .slider-bg-2 {
+        background-attachment: scroll;
+    }
+}
