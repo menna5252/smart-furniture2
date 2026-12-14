@@ -1164,3 +1164,8 @@ body {
         background-attachment: scroll;
     }
 }
+
+.logo > a i {
+    margin-right: 8px;
+    font-size: 22px;
+}
